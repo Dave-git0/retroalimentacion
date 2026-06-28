@@ -1,53 +1,27 @@
-# Guía para foro de retroalimentación en Moodle
-
-## Propósito del foro
-
-El foro permite publicar hallazgos, recibir retroalimentación y construir propuestas de mejora entre pares.
-
-## Publicación inicial sugerida
-
-Cada estudiante o equipo debe publicar una entrada con esta estructura:
-
-```md
 ## Equipo o estudiante
+
+Juan David Rodríguez García
 
 ## Proyecto revisado
 
+Sistema web de control de producción semanal - Taller práctico JavaScript (Semana 11).
+
 ## Bugs principales encontrados
-1. Bug 1 - prioridad - breve explicación.
-2. Bug 2 - prioridad - breve explicación.
-3. Bug 3 - prioridad - breve explicación.
+
+1. Error en la validación del producto (Alta): se utilizaba el operador de asignación (`=`) en lugar del operador de comparación (`===`), por lo que la validación no funcionaba correctamente.
+
+2. Error en el cálculo del resumen (Media): la variable que acumulaba la cantidad total estaba inicializada como texto, generando resultados incorrectos al sumar los registros.
+
+3. Error en la carga de datos de ejemplo (Alta): la función se ejecutaba al cargar la página en vez de hacerlo al hacer clic sobre el botón correspondiente.
 
 ## Evidencia
-Adjuntar capturas o describir ubicación de los archivos en la carpeta `evidencias/`.
+
+Se tomaron capturas del proyecto abierto en Visual Studio Code, del formulario funcionando correctamente, de la consola sin errores y de las pruebas realizadas, almacenadas en la carpeta `evidencias`.
 
 ## Correcciones aplicadas
-Explicar qué se corrigió y cómo se verificó.
+
+Se corrigieron los operadores de comparación, se convirtió la cantidad ingresada a tipo numérico, se ajustó el ciclo que recorría los registros, se corrigió la llamada a las funciones y se verificó el funcionamiento ejecutando nuevamente el proyecto y realizando pruebas con datos válidos e inválidos.
 
 ## Pregunta para mis compañeros
-¿Qué otra mejora recomiendan para fortalecer la usabilidad o la validación del sistema?
-```
 
-## Respuesta a un compañero
-
-Al comentar el trabajo de otra persona o equipo, usa esta estructura:
-
-```md
-## Fortalezas observadas
-
-## Bugs o riesgos detectados
-
-## Recomendación técnica
-
-## Pregunta de mejora
-
-## Valoración respetuosa
-```
-
-## Reglas de participación
-
-- Sé específico: evita decir únicamente “está bien” o “está mal”.
-- Describe pasos para reproducir el bug.
-- Usa lenguaje respetuoso.
-- Diferencia una falla crítica de una sugerencia estética.
-- Propón mejoras posibles de implementar.
+¿Qué otra mejora recomendarían implementar para hacer el formulario más fácil de usar o fortalecer la validación de los datos?
